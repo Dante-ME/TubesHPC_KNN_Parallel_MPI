@@ -196,11 +196,3 @@ make run-seq-small             # sequential on *_small datasets
 make run-mpi-small NP=2        # MPI on *_small datasets
 make clean
 ```
-
-## Roadmap
-
-- **Stage 1 (done):** dataset download + preprocessing.
-- **Stage 2 (done):** sequential KNN baseline (`src/knn_seq.cpp`).
-- **Stage 3 (done):** distributed OpenMPI KNN (`src/knn_mpi.cpp`).
-- **Next:** dataset size / process-count scaling experiments using the benchmark
-  subsets, with results stored in `results/`.
