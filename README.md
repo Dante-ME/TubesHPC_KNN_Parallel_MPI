@@ -1,4 +1,4 @@
-# parallel-knn-mpi
+# parallel-disease-classifier-using-KNN
 
 **Performance Analysis of Distributed KNN Classification for Diabetes
 Classification Using OpenMPI**
